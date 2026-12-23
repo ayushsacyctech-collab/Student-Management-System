@@ -6,27 +6,27 @@ from tkinter import messagebox
 def submit(): 
    print(username.get() , password.get() , Ph_no.get() , Class.get() , Course.get() , Address.get() , Age.get() , Gender.get())
 
-def signup():
-    global root1, username , password , Ph_no ,Class , Course , Address , Age , Gender
-    root1= Toplevel()
-    root1.geometry("630x580+120+50")
-    root1.configure(bg="#0C96DB")
+def ADD():
+    global root5, username , password , Ph_no ,Class , Course , Address , Age , Gender
+    root5= Toplevel()
+    root5.geometry("630x580+120+50")
+    root5.configure(bg="#0C96DB")
     
-    Frame_2 = Frame(root1 , bg="white", height = 280 , width = 500)
+    Frame_2 = Frame(root5 , bg="white", height = 280 , width = 500)
     Frame_2.place(x= 65 , y = 260)
     
 
-    image=Image.open(r"C:\Users\admin\Desktop\Getting Started with Python\Tkinter\Img\logo.jpeg")
+    image=Image.open(r"C:\Users\admin\Desktop\Getting Started with Python\Tkinter\Img\logo-Photoroom.png")
     resize=image.resize((150,150), Image.Resampling.LANCZOS)
     new =ImageTk.PhotoImage (resize)
-    label = ttk.Label(root1,image=new)
+    label = ttk.Label(root5,image=new)
     label.place(x= 225 , y = 40)
 
-    L_Student=Label(root1,text="Student management System",fg="#000000", bg = "#0C96DB" ,bd = 0, font = ("Times New Roman",17))
+    L_Student=Label(root5,text="Student management System",fg="#000000", bg = "#0C96DB" ,bd = 0, font = ("Times New Roman",17))
     L_Student.place(x =170,y=210)
 
-    L_signup=Label(Frame_2,text="Sign Up",fg="white", bg="#0C96DB" ,bd = 0, font = ("Times New Roman",17))
-    L_signup.place(x = 200 , y = 20)
+    L_Add_Student=Label(Frame_2,text="ADD Student",fg="white", bg="#0C96DB" ,bd = 0, font = ("Times New Roman",17))
+    L_Add_Student.place(x = 170 , y = 20)
 
     L_username  = Label(Frame_2,text="Username",fg="#000000", font = ("Times New Roman",13))
     L_username.place(x = 50 ,  y = 70)
@@ -85,10 +85,12 @@ def signup():
     Gender = ttk.Combobox(Frame_2, value = A_Gender ,width = 20)
     Gender.place(x =  279 ,y = 222)
     
-    B_signup=Button(Frame_2 , text ="Sign up", command = submit, font = ("Times New Roman",15),bg="white" , bd = 0)
+    B_signup=Button(Frame_2 , text ="ADD", command = submit, font = ("Times New Roman",15),bg="white" , bd = 0)
     B_signup.place(x =190 , y = 240)
     
     
     
 
-    root1.mainloop() 
+    root5.mainloop() 
+
+

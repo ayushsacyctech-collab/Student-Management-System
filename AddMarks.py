@@ -33,6 +33,7 @@ def Addmarks():
     table.heading("Id" , text= "ID" )
     table.heading("Name" , text = "Name")
     table.heading("Enter Marks" , text = "Enter marks")
+    
 
     table.column("Id" , width = 150)            
     table.column("Name" , width =200)        

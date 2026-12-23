@@ -2,6 +2,7 @@ from tkinter import *
 from tkinter import ttk
 import tkinter as tk
 from VIewMarKS import * 
+from Add_Student import *
 
 def loginDashboard():
     global root2, username, Password
@@ -46,7 +47,7 @@ def loginDashboard():
     B_Update = Button(frame_4, text = "Update " ,  bg = "#0C96DB" , fg = "white" , font = ("Times New Roman " , 14)  )
     B_Update.place(x = 16 , y =  135)
 
-    B_Add_Student =  Button(frame_4 , text = "Add Student" , bg = "#0C96DB" , fg = "white" , font = ("Times New Roman " , 13) )
+    B_Add_Student =  Button(frame_4 , text = "Add Student" ,command = ADD, bg = "#0C96DB" , fg = "white" , font = ("Times New Roman " , 13) )
     B_Add_Student.place(x = 6 , y = 200)
 
     B_Delete_Student =  Button(frame_4 , text = "Delete Student" , bg = "#0C96DB" , fg = "white" , font = ("Times New Roman " , 11) )

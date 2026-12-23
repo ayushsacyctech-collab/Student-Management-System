@@ -1,7 +1,6 @@
 from tkinter import *
 from tkinter import ttk
 from PIL import ImageTk
-from Signup import *
 from tkinter import messagebox
 from LoginDashboard import *
 from PIL import Image
@@ -18,7 +17,7 @@ def signin():
     else:
         messagebox.showwarning("Login Failed","Username or Password is Wrong!!")
 
-    
+
 
 def login():
     global root, username, Password , B_login
@@ -60,9 +59,6 @@ def login():
 
     B_login=Button(Frame_1 ,command=signin, text ="Login", font = ("Times New Roman",13),bg="white" , bd = 0)
     B_login.place(x =110 , y = 300)
-
-    B_create_acc = Button(Frame_1, command=signup, text = "Create account ", font = ("Times New Roman",13),bg="white" , bd = 0)
-    B_create_acc.place(x = 78 , y = 340)
 
     root.mainloop() 
 
